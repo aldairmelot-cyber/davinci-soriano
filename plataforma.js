@@ -25,7 +25,7 @@
   /* Colecciones de la app (para respaldar y restaurar). */
   const COLECCIONES = [
     "config", "mapeos", "periodos", "balances", "presupuesto", "presupuesto_notas", "ppto_def", "ppto_prop",
-    "retencion", "iva", "ica", "cartera", "cartera_c", "cartera_p", "aux", "conc", "_usuarios", "_roles",
+    "retencion", "iva", "ica", "cartera", "cartera_c", "cartera_p", "aux", "conc", "comunicaciones", "legal", "legal_partes", "_usuarios", "_roles",
   ];
 
   /* ------------------------------------------------------------------ perfiles */
