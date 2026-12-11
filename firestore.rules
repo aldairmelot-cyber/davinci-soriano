@@ -20,7 +20,8 @@ service cloud.firestore {
       return autenticado() && correo() in [
         'aldairmelot@gmail.com',
         'aldair.melot@gmail.com',
-        'davincisorianoedificio@gmail.com'
+        'davincisorianoedificio@gmail.com',
+        'edificiodavincisoriano@gmail.com'
       ];
     }
     function tieneRol() {
