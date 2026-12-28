@@ -1,6 +1,6 @@
 # Estados Financieros · Edificio Davinci Soriano P.H.
 
-Aplicación web para generar, a partir de los balances de prueba mensuales, los estados financieros de la copropiedad (ESF, ERI, ECP, EFE, indicadores, notas y certificación). También cubre informe de gestión, presupuesto, fondo de imprevistos, cartera, carteleras, cobro jurídico, impuestos, libro auxiliar y conciliaciones bancarias.
+Aplicación web para generar, a partir de los balances de prueba mensuales, los estados financieros de la copropiedad (ESF, ERI, ECP, EFE, indicadores, notas y certificación). También cubre informe de gestión, presupuesto, fondo de imprevistos, cartera, carteleras, cobro jurídico, impuestos, libro auxiliar, facturas de proveedores (reporte de la DIAN contra el libro auxiliar) y conciliaciones bancarias.
 
 Es un sitio estático: un solo `index.html` que se ejecuta completo en el navegador. Los archivos contables se procesan en el equipo de quien los carga. Los datos viven en Firebase, no en este repositorio.
 
